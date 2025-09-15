@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A clean, semantic HTML-only starter template focused on accessibility and best practices." />
+  <title>HTML-Only Starter Template</title>
+</head>
+<body>
+  <!-- Skip link (works without CSS; browser will jump to #main) -->
+  <a href="#main">Skip to main content</a>
+
+  <!-- Site header and navigation -->
+  <header role="banner">
+    <h1>
+      <a href="/">Modern HTML Starter</a>
+    </h1>
+
+    <nav role="navigation" aria-label="Primary navigation">
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero / Intro -->
+  <main id="main" role="main" tabindex="-1">
+    <section aria-labelledby="hero-heading">
+      <h2 id="hero-heading">A clean HTML-only template</h2>
+      <p>
+        This template uses semantic elements and accessible markup without CSS or JavaScript.
+        It's a good starting point when you want purely HTML content.
+      </p>
+      <p>
+        Use meaningful headings, descriptive link text, and proper form controls for accessibility.
+      </p>
+    </section>
+
+    <!-- Features -->
+    <section id="features" aria-labelledby="features-heading">
+      <h3 id="features-heading">Core features</h3>
+      <ul>
+        <li>Semantic HTML5: &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;article&gt;, &lt;aside&gt;, &lt;footer&gt;.</li>
+        <li>Accessible form controls with labels and required attributes.</li>
+        <li>No external resources — works even with stylesheets/scripts turned off.</li>
+      </ul>
+    </section>
+
+    <!-- Example article -->
+    <article aria-labelledby="article-title">
+      <h3 id="article-title">Example content</h3>
+      <p>
+        Example paragraphs demonstrate readable structure. Use &lt;p&gt; for paragraphs, &lt;ul&gt;/&lt;ol&gt; for lists,
+        and &lt;figure&gt; with &lt;figcaption&gt; for images with descriptions.
+      </p>
+
+      <figure>
+        <!-- Placeholder image: replace the src with a real image in production -->
+        <img src="https://via.placeholder.com/600x300?text=Placeholder+Image" alt="Example placeholder showing a modern layout" />
+        <figcaption>Figure: Example placeholder image with descriptive alt text and caption.</figcaption>
+      </figure>
+    </article>
+
+    <!-- Simple accessible contact form (HTML-only validation) -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h3 id="contact-heading">Contact</h3>
+      <p>If you want to test HTML5 validation, try submitting this form without filling required fields.</p>
+
+      <form action="#" method="post" novalidate>
+        <div>
+          <label for="name">Name (required)</label><br />
+          <input id="name" name="name" type="text" required minlength="2" placeholder="Jane Doe" />
+        </div>
+
+        <div>
+          <label for="email">Email (required)</label><br />
+          <input id="email" name="email" type="email" required placeholder="you@example.com" />
+        </div>
+
+        <div>
+          <label for="subject">Subject</label><br />
+          <input id="subject" name="subject" type="text" placeholder="How can we help?" />
+        </div>
+
+        <div>
+          <label for="message">Message (required)</label><br />
+          <textarea id="message" name="message" required minlength="10" placeholder="Write your message here..."></textarea>
+        </div>
+
+        <div>
+          <button type="submit">Send Message</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Gallery (HTML-only placeholders) -->
+    <section id="gallery" aria-labelledby="gallery-heading">
+      <h3 id="gallery-heading">Gallery</h3>
+      <p>Replace placeholders with real images and descriptive alt text.</p>
+      <ul>
+        <li>
+          <img src="https://via.placeholder.com/300x180?text=Image+1" alt="Gallery image 1 showing example content" />
+        </li>
+        <li>
+          <img src="https://via.placeholder.com/300x180?text=Image+2" alt="Gallery image 2 showing example content" />
+        </li>
+        <li>
+          <img src="https://via.placeholder.com/300x180?text=Image+3" alt="Gallery image 3 showing example content" />
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Site footer -->
+  <footer role="contentinfo">
+    <p>&copy; <time datetime="2025-09-05">2025</time> Modern HTML Starter — All rights reserved.</p>
+    <p><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
+  </footer>
+</body>
+</html>
